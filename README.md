@@ -1,6 +1,6 @@
 # tiny-neural-net
 
-A neural network with backpropagation in about 80 lines of plain Python. No NumPy, no frameworks, nothing hidden.
+A neural network with backpropagation in under 70 lines of plain Python. No NumPy, no frameworks, nothing hidden.
 
 ## See it learn
 
