@@ -1,5 +1,7 @@
 # tiny-neural-net
 
+By William Lovequist
+
 A neural network with backpropagation in under 70 lines of plain Python. No NumPy, no frameworks, nothing hidden.
 
 ## See it learn
